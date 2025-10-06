@@ -1,0 +1,39 @@
+Academic OS
+**Stop deciding what to study. Just study.**
+
+A simple desktop app that prioritizes your study decks based on confidence levels and test dates.
+
+## The Problem
+
+You sit down to study. You have 5 subjects. 3 tests coming up. You spend 15 minutes trying to guess what to study, just to end up doomscrolling.
+
+## The Solution
+
+1. Add your topics/decks
+2. Rate your confidence 
+3. Add test dates
+4. Hit one button
+5. It tells you exactly what to study today
+
+No overthinking. No decision paralysis. Just priorities.
+
+## Download
+
+**[Get the latest beta →](https://github.com/Keeploo/acadOS/releases)**
+
+**Note:** Windows only. Mac/Linux support coming later.
+
+## Installation
+
+Windows Defender will show a warning because this app is not code-signed (costs $400/year for small developers).
+
+The app is safe - just unsigned.
+
+**To install:**
+1. Download the .exe from Releases
+2. Click "More info" on the Windows warning
+3. Click "Run anyway"
+
+Current Status - Beta v0.1.0 - actively seeking feedback from testers
+
+Built by a student who was tired of decision paralysis.
